@@ -15,3 +15,6 @@ def filter_odd_even(squares):
 start_range = int(input("Enter the starting range: "))
 end_range = int(input("Enter the ending range: "))
 squared_values = square_values(start_range, end_range)
+print(squared_values)
+print("Squares of odd numbers:", filter_odd_even(squared_values)[0])
+print("Squares of even numbers:", filter_odd_even(squared_values)[1])
